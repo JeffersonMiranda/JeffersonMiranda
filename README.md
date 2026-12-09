@@ -21,4 +21,4 @@ I enjoy traveling, experiencing new cultures, and playing chess.
 **Connect & Availability**  
 Based in Brazil · Full overlap with US & EMEA time zones · Open to remote roles or international relocation worldwide
 
-[LinkedIn](https://www.linkedin.com/in/jefferson-1994) · [Email](mailto:jeffersonmiranda94@outlook.com)
+[LinkedIn](https://www.linkedin.com/in/jefferson-1994) · jeffersonmiranda94@outlook.com
