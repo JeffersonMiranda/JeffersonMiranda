@@ -1,4 +1,4 @@
-# Jefferson Miranda Carvalho
+# Jefferson Miranda
 
 **Frontend Engineer**  
 TypeScript · React · Vue.js · Design Systems
