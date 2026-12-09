@@ -1,16 +1,24 @@
-## Hi there 👋
+# Jefferson Miranda Carvalho
 
-<!--
-**JeffersonMiranda/JeffersonMiranda** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Frontend Engineer**  
+TypeScript · React · Vue.js · Design Systems
 
-Here are some ideas to get you started:
+I'm a frontend engineer with 8+ years of experience (6+ years working fully remotely) building scalable web applications, component libraries, and B2B/B2C platforms for companies across Europe and the US. Most recently, I spent over four years at [Lendis](https://lendis.io) in Berlin engineering internal operations ERPs, customer-facing e-commerce interfaces, and Storybook design systems, following earlier work building web applications and interactive experiences for Fortune 500 brands.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My focus sits at the intersection of UI craft, frontend architecture, and product execution—translating complex workflows into clean, responsive interfaces and integrating backend APIs end to end.
+
+### Technical Stack
+- **Frontend & UI:** TypeScript, JavaScript, React, Vue.js, Tailwind CSS, Ant Design, Storybook, Design Systems
+- **State, Data & Testing:** TanStack Query, Jotai, Vite, REST APIs, Vitest, Jest, Cypress, AI-Assisted Development (Cursor, GitHub Copilot)
+- **Backend & Cloud *(actively expanding)*:** AWS (EventBridge, SQS, S3, Amplify), Python (Django REST), Ruby on Rails, PostgreSQL
+- **Mobile:** React Native & Expo (building cross-platform apps with AI-assisted workflows)
+
+### Outside of Code
+I enjoy traveling, experiencing new cultures, and playing chess.
+
+---
+
+**Connect & Availability**  
+Based in Brazil · Full overlap with US & EMEA time zones · Open to remote roles or international relocation worldwide
+
+[LinkedIn](https://www.linkedin.com/in/jefferson-1994) · [Email](mailto:jeffersonmiranda94@outlook.com)
