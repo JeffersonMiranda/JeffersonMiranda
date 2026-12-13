@@ -16,9 +16,9 @@ My focus sits at the intersection of UI craft, frontend architecture, and produc
 ### Featured Personal Projects
 *Personal projects built for study, experimentation, and prototyping:*
 
-- **[World Causes](https://github.com/JeffersonMiranda/world-causes-poc)** — Interactive 2D global data visualization map built with **Vue 3, TypeScript, and D3.js (GeoJSON/TopoJSON)**, enabling country-level exploration, search, and comparison across key humanitarian and environmental indicators.
+- **[World Causes](https://github.com/JeffersonMiranda/world-causes)** — Interactive 2D global data visualization map built with **Vue 3, TypeScript, and D3.js (GeoJSON/TopoJSON)**, enabling country-level exploration, search, and comparison across key humanitarian and environmental indicators.
 - **[Instrutor Já](https://github.com/JeffersonMiranda/instrutor-ja)** — Cross-platform mobile and web MVP marketplace built with **React Native, Expo, and TypeScript** using AI-assisted workflows and **mock data**, connecting student drivers with accredited independent driving instructors.
-- **[Corona Prevention Game](https://github.com/JeffersonMiranda)** — Interactive browser game built with **Phaser**, focused on responsive arcade mechanics, state management, and cross-device web playability.
+- **[Corona Prevention Game](https://github.com/JeffersonMiranda/coronavirus-prevention-game)** — Interactive browser game built with **Phaser**, focused on responsive arcade mechanics, state management, and cross-device web playability.
 
 ### Outside of Code
 I enjoy traveling, experiencing new cultures, and playing chess.
