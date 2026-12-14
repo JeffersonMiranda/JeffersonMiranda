@@ -10,7 +10,7 @@ My focus sits at the intersection of UI craft, frontend architecture, and produc
 ### Technical Stack
 - **Frontend & UI:** TypeScript, JavaScript, React, Vue.js, Tailwind CSS, Ant Design, Storybook, Design Systems
 - **State, Data & Testing:** TanStack Query, Jotai, Vite, REST APIs, Vitest, Jest, Cypress, AI-Assisted Development (Cursor, GitHub Copilot)
-- **Backend & Cloud *(actively expanding)*:** AWS (EventBridge, SQS, S3, Amplify), Python (Django REST), Ruby on Rails, PostgreSQL
+- **Backend & Cloud:** Node.js, Python (Django REST), Ruby on Rails, PostgreSQL — *working familiarity with AWS (EventBridge, SQS, S3, Lambda, Amplify) through integrations and personal projects*
 - **Mobile:** React Native & Expo (building cross-platform apps with AI-assisted workflows)
 
 ### Featured Personal Projects
