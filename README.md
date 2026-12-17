@@ -1,31 +1,68 @@
 # Jefferson Miranda
 
-**Frontend Engineer**  
-TypeScript · React · Vue.js · Design Systems
+**Product-minded Frontend Engineer**  
+TypeScript · React · Vue.js · Frontend Architecture · Design Systems
 
-I'm a frontend engineer with 8+ years of experience (6+ years working fully remotely) building scalable web applications, component libraries, and B2B/B2C platforms for companies across Europe and the US. Most recently, I spent over four years at [Lendis](https://lendis.io) in Berlin engineering internal operations ERPs, customer-facing e-commerce interfaces, and Storybook design systems, following earlier work building web applications and interactive experiences for Fortune 500 brands.
+I'm a software engineer based in Brazil with 8+ years of experience building web applications for European and US companies, including more than six years working remotely.
 
-My focus sits at the intersection of UI craft, frontend architecture, and product execution—translating complex workflows into clean, responsive interfaces and integrating backend APIs end to end.
+Most recently, I spent over four years at [Lendis](https://lendis.de), a B2B SaaS startup in Berlin, where I became the main frontend engineer across two teams. I worked on an internal ERP, an online store, frontend architecture, design systems and performance improvements.
+
+Before that, I worked at [ArcTouch](https://arctouch.com), building websites, ecommerce platforms and interactive experiences for brands including Amazon's eero, Applebee's and Gillette.
+
+### How I Work
+
+I enjoy building interfaces, solving usability problems and working closely with designers and product managers.
+
+I care about clean code and maintainable architecture, but I also believe that good engineering means knowing when to keep things simple. We're here to deliver useful products.
+
+I use AI tools daily to speed up development, explore different solutions, refactor code and write tests. I break complex tasks into smaller steps, review generated code and always keep critical business logic under human review.
 
 ### Technical Stack
-- **Frontend & UI:** TypeScript, JavaScript, React, Vue.js, Tailwind CSS, Ant Design, Storybook, Design Systems
-- **State, Data & Testing:** TanStack Query, Jotai, Vite, REST APIs, Vitest, Jest, Cypress, AI-Assisted Development (Cursor, GitHub Copilot)
-- **Backend & Cloud:** Node.js, Python (Django REST), Ruby on Rails, PostgreSQL — *working familiarity with AWS (EventBridge, SQS, S3, Lambda, Amplify) through integrations and personal projects*
-- **Mobile:** React Native & Expo (building cross-platform apps with AI-assisted workflows)
 
-### Featured Personal Projects
-*Personal projects built for study, experimentation, and prototyping:*
+- **Frontend:** TypeScript, JavaScript, React, Next.js, Vue.js, HTML, CSS
+- **UI & Styling:** Tailwind CSS, SCSS, Styled Components, Ant Design, Storybook, Figma
+- **State & Data:** TanStack Query, Jotai, Redux, React Hook Form, REST APIs
+- **Testing:** Vitest, Jest, React Testing Library, Cypress
+- **Backend:** Node.js, Django, Ruby on Rails, PostgreSQL
+- **Tooling:** Git, Vite, Biome, Cursor, GitHub Copilot
 
-- **[World Causes](https://github.com/JeffersonMiranda/world-causes)** — Interactive 2D global data visualization map built with **Vue 3, TypeScript, and D3.js (GeoJSON/TopoJSON)**, enabling country-level exploration, search, and comparison across key humanitarian and environmental indicators.
-- **[Instrutor Já](https://github.com/JeffersonMiranda/instrutor-ja)** — Cross-platform mobile and web MVP marketplace built with **React Native, Expo, and TypeScript** using AI-assisted workflows and **mock data**, connecting student drivers with accredited independent driving instructors.
-- **[Corona Prevention Game](https://github.com/JeffersonMiranda/coronavirus-prevention-game)** — Interactive browser game built with **Phaser**, focused on responsive arcade mechanics, state management, and cross-device web playability.
+### Currently Exploring
+
+- **Applied AI:** Vercel AI SDK, Gemini SDK, RAG, embeddings and pgvector
+- **Cloud & Architecture:** AWS, event-driven architecture, Docker and GitHub Actions
+- **Mobile Development:** React Native and Expo
+- **Data Visualization:** D3.js
+
+### Featured Projects
+
+#### [World Causes](https://github.com/JeffersonMiranda/world-causes)
+
+An interactive world map where you can explore and compare countries using humanitarian and environmental indicators from the World Bank.
+
+**Stack:** Vue 3, TypeScript, D3.js, GeoJSON, TopoJSON
+
+[Live Demo](https://main.d2kshd6k543hal.amplifyapp.com/)
+
+#### [Instrutor Já](https://github.com/JeffersonMiranda/instrutor-ja)
+
+A mobile and web marketplace prototype that connects learner drivers with independent driving instructors in Brazil. Built with mock data to explore the product experience.
+
+**Stack:** React Native, Expo, TypeScript
+
+#### [Corona Prevention Game](https://github.com/JeffersonMiranda/coronavirus-prevention-game)
+
+A browser game built with Phaser, exploring game mechanics, animations, state management and responsive controls.
+
+**Stack:** JavaScript, Phaser
 
 ### Outside of Code
-I enjoy traveling, experiencing new cultures, and playing chess.
+
+I enjoy skydiving, traveling, discovering new cultures and playing chess.
 
 ---
 
-**Connect & Availability**  
-Based in Brazil · Full overlap with US & EMEA time zones · Open to remote roles or international relocation worldwide
+### Let's Connect
 
-[LinkedIn](https://www.linkedin.com/in/jefferson-1994) · jeffersonmiranda94@outlook.com
+Based in Brazil and open to international remote opportunities and relocation.
+
+[LinkedIn](https://www.linkedin.com/in/jefferson-1994) · [Email](mailto:jeffersonmiranda94@outlook.com)
